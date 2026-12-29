@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+*.log
+hotel_bot.backup.py
+hotel_bot.prev.py
+hotel_bot.before_msg_fix.py
+hotel_bot.before_hard_filter.py
+.env
